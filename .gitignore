@@ -1,0 +1,8 @@
+__pycache__/
+*.blend1
+*.lock
+.hyperframes/
+node_modules/
+lesson/demo/2d/frames/
+lesson/demo/3d/render/
+meningitis-reel/tools/snaps*/

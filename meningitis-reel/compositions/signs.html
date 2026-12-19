@@ -1,0 +1,50 @@
+<template>
+  <style>
+#root { position:absolute; inset:0; font-family:'Montserrat', sans-serif; color:var(--ink); overflow:hidden; }
+.kick { position:absolute; left:110px; right:110px; top:350px; text-align:center; font:800 34px/1 'Montserrat', sans-serif;
+  letter-spacing:.22em; color:var(--teal); }
+.kick b { color:var(--grey); font-weight:800; margin-right:18px; }
+.chip { display:inline-block; font:800 36px/1 'Montserrat', sans-serif; color:#fff; background:var(--ink); padding:16px 24px; border-radius:40px; }
+
+.sg { position:absolute; left:110px; right:90px; font:800 48px/1 'Montserrat'; color:var(--ink); display:flex; align-items:center; }
+.sg em { font-style:normal; width:64px; height:64px; border-radius:18px; background:var(--teal); color:#fff;
+  display:flex; align-items:center; justify-content:center; font-size:34px; margin-right:28px; flex:none; }
+#signs-6 em { background:#d62839; } #signs-6 { color:#b3202f; }
+
+#sg-gl { position:absolute; left:110px; right:110px; top:945px; display:flex; align-items:center; gap:26px; }
+#sg-gl .g1 { font:900 38px/1 'Montserrat'; color:#b3202f; margin-bottom:10px; }
+#sg-gl .g2 { font:700 28px/1.3 'Montserrat'; color:var(--ink); } #sg-gl b { color:#b3202f; }
+</style>
+  <div id="root" data-composition-id="signs" data-width="1080" data-height="1920">
+    <div class="kick" id="signs-kick"><b>07</b>KNOW THE SIGNS</div>
+    <div class="sg" id="signs-0" style="top:410px"><em>1</em>SUDDEN HIGH FEVER</div>
+    <div class="sg" id="signs-1" style="top:486px"><em>2</em>SEVERE HEADACHE</div>
+    <div class="sg" id="signs-2" style="top:562px"><em>3</em>STIFF NECK</div>
+    <div class="sg" id="signs-3" style="top:638px"><em>4</em>LIGHT HURTS THE EYES</div>
+    <div class="sg" id="signs-4" style="top:714px"><em>5</em>CONFUSION · SLEEPINESS</div>
+    <div class="sg" id="signs-5" style="top:790px"><em>6</em>VOMITING</div>
+    <div class="sg" id="signs-6" style="top:866px"><em>7</em>A RASH THAT WON'T FADE</div>
+    <div id="sg-gl">
+      <svg width="190" height="190" viewBox="0 0 300 300">
+        <rect x="20" y="20" width="260" height="260" rx="40" fill="#f6dcd3"/><circle cx="120" cy="110" r="13" fill="#b3202f"/><circle cx="165" cy="150" r="10" fill="#b3202f"/><circle cx="95" cy="170" r="9" fill="#b3202f"/><circle cx="190" cy="95" r="11" fill="#b3202f"/><circle cx="140" cy="205" r="12" fill="#b3202f"/><circle cx="215" cy="180" r="9" fill="#b3202f"/><circle cx="75" cy="120" r="8" fill="#b3202f"/><circle cx="175" cy="240" r="8" fill="#b3202f"/>
+        <g id="sg-cup"><circle cx="150" cy="150" r="120" fill="rgba(200,235,240,.35)" stroke="#7fb6bd" stroke-width="10"/><circle cx="115" cy="110" r="40" fill="rgba(255,255,255,.45)"/></g>
+      </svg>
+      <div><div class="g1">THE GLASS TEST</div><div class="g2">press a glass on the rash.<br>If the spots stay: <b>emergency</b>.</div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#signs-kick", {opacity:0, y:-20}, {opacity:1, y:0, duration:.45, ease:"power3.out"}, 0.05);
+    tl.fromTo("#signs-0", {opacity:0, x:60}, {opacity:1, x:0, duration:0.32, ease:"power3.out"}, 2.0650000000000004);
+    tl.fromTo("#signs-1", {opacity:0, x:60}, {opacity:1, x:0, duration:0.32, ease:"power3.out"}, 3.3030000000000004);
+    tl.fromTo("#signs-2", {opacity:0, x:60}, {opacity:1, x:0, duration:0.32, ease:"power3.out"}, 4.072);
+    tl.fromTo("#signs-3", {opacity:0, x:60}, {opacity:1, x:0, duration:0.32, ease:"power3.out"}, 5.118);
+    tl.fromTo("#signs-4", {opacity:0, x:60}, {opacity:1, x:0, duration:0.32, ease:"power3.out"}, 6.38);
+    tl.fromTo("#signs-5", {opacity:0, x:60}, {opacity:1, x:0, duration:0.32, ease:"power3.out"}, 8.135);
+    tl.fromTo("#signs-6", {opacity:0, x:60}, {opacity:1, x:0, duration:0.32, ease:"power3.out"}, 9.132);
+    tl.fromTo("#sg-gl", {opacity:0, y:30}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 9.082);
+    tl.fromTo("#sg-cup", {x:-160, y:-140}, {x:0, y:0, duration:.7, ease:"power2.out"}, 10.477);
+
+    window.__timelines["signs"] = tl;
+  </script>
+</template>

@@ -1,0 +1,24 @@
+<template>
+  <style>
+#root { position:absolute; inset:0; font-family:'Montserrat', sans-serif; color:var(--ink); overflow:hidden; }
+.kick { position:absolute; left:110px; right:110px; top:350px; text-align:center; font:800 34px/1 'Montserrat', sans-serif;
+  letter-spacing:.22em; color:var(--teal); }
+.kick b { color:var(--grey); font-weight:800; margin-right:18px; }
+.chip { display:inline-block; font:800 36px/1 'Montserrat', sans-serif; color:#fff; background:var(--ink); padding:16px 24px; border-radius:40px; }
+
+#bd-row { position:absolute; left:110px; right:110px; top:232px; display:flex; align-items:center; justify-content:center; }
+#bd-logo { width:96px; height:96px; object-fit:contain; border-radius:50%; background:#fff; box-shadow:0 2px 10px rgba(0,0,0,.08); }
+#bd-name { font:800 28px/1.2 'Montserrat', sans-serif; color:#487e84; margin-left:18px; letter-spacing:.03em; }
+</style>
+  <div id="root" data-composition-id="badge" data-width="1080" data-height="1920">
+
+    <div id="bd-row"><img id="bd-logo" src="assets/img/logo.jpg" alt=""><span id="bd-name">GIFTED STUDENTS SCHOOL<br>BASRA</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#bd-row', {opacity:0}, {opacity:1, duration:.3}, 0);
+    tl.to('#bd-name', {color:'#ffffff', duration:.25}, 105.496);
+    tl.to('#bd-name', {color:'#487e84', duration:.01}, 112.056);
+    window.__timelines["badge"] = tl;
+  </script>
+</template>

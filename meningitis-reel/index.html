@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+    <style>
+      :root { --teal:#007e8a; --grey:#909090; --slate:#487e84; --ink:#1d4b51; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { margin:0; width:1080px; height:1920px; overflow:hidden; background:#fff; }
+      #main { width:100%; height:100%; position:relative; }
+      #bg { position:absolute; inset:0; background:linear-gradient(180deg,#ffffff 0%,#f1f7f8 100%); }
+    </style>
+  </head>
+  <body>
+    <div id="main" data-composition-id="main" data-start="0" data-duration="115.876" data-width="1080" data-height="1920">
+      <div id="bg"><svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0">
+        <path d="M0 1500 C 260 1420 420 1600 1080 1460 L1080 1920 L0 1920 Z" fill="#007e8a" opacity=".07"/>
+        <path d="M0 1620 C 300 1560 640 1720 1080 1600 L1080 1920 L0 1920 Z" fill="#007e8a" opacity=".09"/>
+        <path d="M0 1760 C 380 1700 700 1820 1080 1740 L1080 1920 L0 1920 Z" fill="#909090" opacity=".08"/></svg></div>
+      <div id="stage" data-composition-id="stage" data-composition-src="compositions/stage.html" data-start="0" data-duration="112.076" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+      <div id="badge" data-composition-id="badge" data-composition-src="compositions/badge.html" data-start="0" data-duration="112.076" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:20"></div>
+      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0.0" data-duration="6.892" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="what" data-composition-id="what" data-composition-src="compositions/what.html" data-start="6.892" data-duration="6.562" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="layers" data-composition-id="layers" data-composition-src="compositions/layers.html" data-start="13.454" data-duration="9.806" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="infect" data-composition-id="infect" data-composition-src="compositions/infect.html" data-start="23.26" data-duration="5.79" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="cause" data-composition-id="cause" data-composition-src="compositions/cause.html" data-start="29.05" data-duration="9.678" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="risk" data-composition-id="risk" data-composition-src="compositions/risk.html" data-start="38.728" data-duration="9.724" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="spread" data-composition-id="spread" data-composition-src="compositions/spread.html" data-start="48.452" data-duration="5.836" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="signs" data-composition-id="signs" data-composition-src="compositions/signs.html" data-start="54.288" data-duration="12.766" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="babies" data-composition-id="babies" data-composition-src="compositions/babies.html" data-start="67.054" data-duration="8.014" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="diagnose" data-composition-id="diagnose" data-composition-src="compositions/diagnose.html" data-start="75.068" data-duration="8.862" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="treat" data-composition-id="treat" data-composition-src="compositions/treat.html" data-start="83.93" data-duration="12.01" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="protect" data-composition-id="protect" data-composition-src="compositions/protect.html" data-start="95.94" data-duration="9.556" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="act" data-composition-id="act" data-composition-src="compositions/act.html" data-start="105.496" data-duration="6.58" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="end" data-composition-id="end" data-composition-src="compositions/end.html" data-start="112.076" data-duration="3.8" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="112.076" data-track-index="4" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:30"></div>
+      <audio id="vo-hook" class="clip" src="assets/audio/vo_hook.mp3" data-start="0.25" data-duration="6.192" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-what" class="clip" src="assets/audio/vo_what.mp3" data-start="7.142" data-duration="5.712" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-layers" class="clip" src="assets/audio/vo_layers.mp3" data-start="13.704" data-duration="8.856" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-infect" class="clip" src="assets/audio/vo_infect.mp3" data-start="23.51" data-duration="3.84" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-cause" class="clip" src="assets/audio/vo_cause.mp3" data-start="29.3" data-duration="8.928" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-risk" class="clip" src="assets/audio/vo_risk.mp3" data-start="38.978" data-duration="9.024" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-spread" class="clip" src="assets/audio/vo_spread.mp3" data-start="48.702" data-duration="5.136" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-signs" class="clip" src="assets/audio/vo_signs.mp3" data-start="54.538" data-duration="11.616" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-babies" class="clip" src="assets/audio/vo_babies.mp3" data-start="67.304" data-duration="6.864" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-diagnose" class="clip" src="assets/audio/vo_diagnose.mp3" data-start="75.318" data-duration="7.512" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-treat" class="clip" src="assets/audio/vo_treat.mp3" data-start="84.18" data-duration="11.16" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-protect" class="clip" src="assets/audio/vo_protect.mp3" data-start="96.19" data-duration="8.856" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-act" class="clip" src="assets/audio/vo_act.mp3" data-start="105.746" data-duration="5.88" data-track-index="3" data-volume="1"></audio>
+      <audio id="sfx-0" class="clip" src="assets/audio/whoosh-short.mp3" data-start="6.742" data-duration="2.6" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="sfx-1" class="clip" src="assets/audio/whoosh-short.mp3" data-start="13.304" data-duration="2.6" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-2" class="clip" src="assets/audio/whoosh-short.mp3" data-start="23.110" data-duration="2.6" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="sfx-3" class="clip" src="assets/audio/whoosh-short.mp3" data-start="28.900" data-duration="2.6" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-4" class="clip" src="assets/audio/whoosh-short.mp3" data-start="38.578" data-duration="2.6" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="sfx-5" class="clip" src="assets/audio/whoosh-short.mp3" data-start="48.302" data-duration="2.6" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-6" class="clip" src="assets/audio/whoosh-short.mp3" data-start="54.138" data-duration="2.6" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="sfx-7" class="clip" src="assets/audio/whoosh-short.mp3" data-start="66.904" data-duration="2.6" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-8" class="clip" src="assets/audio/whoosh-short.mp3" data-start="74.918" data-duration="2.6" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="sfx-9" class="clip" src="assets/audio/whoosh-short.mp3" data-start="83.780" data-duration="2.6" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-10" class="clip" src="assets/audio/whoosh-short.mp3" data-start="95.790" data-duration="2.6" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="sfx-11" class="clip" src="assets/audio/whoosh-short.mp3" data-start="105.346" data-duration="2.6" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="sfx-12" class="clip" src="assets/audio/whoosh-short.mp3" data-start="111.926" data-duration="2.6" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="music" class="clip" src="assets/audio/track_long.mp3" data-start="0" data-duration="115.876" data-track-index="7" data-volume="0.12" data-fade-in="0.5" data-fade-out="3"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

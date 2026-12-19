@@ -1,0 +1,39 @@
+<template>
+  <style>
+#root { position:absolute; inset:0; font-family:'Montserrat', sans-serif; color:var(--ink); overflow:hidden; }
+.kick { position:absolute; left:110px; right:110px; top:350px; text-align:center; font:800 34px/1 'Montserrat', sans-serif;
+  letter-spacing:.22em; color:var(--teal); }
+.kick b { color:var(--grey); font-weight:800; margin-right:18px; }
+.chip { display:inline-block; font:800 36px/1 'Montserrat', sans-serif; color:#fff; background:var(--ink); padding:16px 24px; border-radius:40px; }
+
+#tr-ab { position:absolute; left:110px; right:110px; top:430px; text-align:center; background:#e6f2f3; border-radius:30px; padding:26px 20px; }
+#tr-ab .a { font:900 64px/1 'Montserrat'; color:var(--teal); } #tr-ab .b { font:700 32px/1.2 'Montserrat'; color:var(--ink); margin-top:10px; }
+.tr { position:absolute; left:110px; right:110px; }
+.tr .n { font:900 62px/1 'Montserrat'; color:var(--ink); display:inline-block; vertical-align:middle; width:240px; }
+.tr .ppl { display:inline-flex; vertical-align:middle; gap:4px; }
+.tr .l { font:700 32px/1.2 'Montserrat'; color:var(--grey); margin-top:14px; }
+.pp { display:inline-block; }
+#tr-chips { position:absolute; left:110px; right:110px; top:1015px; display:flex; justify-content:center; gap:12px; }
+#tr-chips .chip { font-size:28px; padding:14px 18px; background:#b3202f; }
+</style>
+  <div id="root" data-composition-id="treat" data-width="1080" data-height="1920">
+    <div class="kick" id="treat-kick"><b>10</b>TREATMENT</div>
+    <div id="tr-ab"><div class="a">ANTIBIOTICS</div><div class="b">through a drip · as fast as possible</div></div>
+    <div class="tr" id="tr-r6" style="top:640px"><div class="n">1 in 6</div><div class="ppl"><span class="pp" id="tr-6-0"><svg width="70" height="70" viewBox="0 0 60 60"><circle cx="30" cy="16" r="11" fill="#c6d3d5"/><path d="M10 58 q0 -28 20 -28 q20 0 20 28 z" fill="#c6d3d5"/></svg></span><span class="pp" id="tr-6-1"><svg width="70" height="70" viewBox="0 0 60 60"><circle cx="30" cy="16" r="11" fill="#c6d3d5"/><path d="M10 58 q0 -28 20 -28 q20 0 20 28 z" fill="#c6d3d5"/></svg></span><span class="pp" id="tr-6-2"><svg width="70" height="70" viewBox="0 0 60 60"><circle cx="30" cy="16" r="11" fill="#c6d3d5"/><path d="M10 58 q0 -28 20 -28 q20 0 20 28 z" fill="#c6d3d5"/></svg></span><span class="pp" id="tr-6-3"><svg width="70" height="70" viewBox="0 0 60 60"><circle cx="30" cy="16" r="11" fill="#c6d3d5"/><path d="M10 58 q0 -28 20 -28 q20 0 20 28 z" fill="#c6d3d5"/></svg></span><span class="pp" id="tr-6-4"><svg width="70" height="70" viewBox="0 0 60 60"><circle cx="30" cy="16" r="11" fill="#c6d3d5"/><path d="M10 58 q0 -28 20 -28 q20 0 20 28 z" fill="#c6d3d5"/></svg></span><span class="pp" id="tr-6-5"><svg width="70" height="70" viewBox="0 0 60 60"><circle cx="30" cy="16" r="11" fill="#c6d3d5"/><path d="M10 58 q0 -28 20 -28 q20 0 20 28 z" fill="#c6d3d5"/></svg></span></div><div class="l">die, even with treatment</div></div>
+    <div class="tr" id="tr-r5" style="top:840px"><div class="n">1 in 5</div><div class="ppl"><span class="pp" id="tr-5-0"><svg width="70" height="70" viewBox="0 0 60 60"><circle cx="30" cy="16" r="11" fill="#c6d3d5"/><path d="M10 58 q0 -28 20 -28 q20 0 20 28 z" fill="#c6d3d5"/></svg></span><span class="pp" id="tr-5-1"><svg width="70" height="70" viewBox="0 0 60 60"><circle cx="30" cy="16" r="11" fill="#c6d3d5"/><path d="M10 58 q0 -28 20 -28 q20 0 20 28 z" fill="#c6d3d5"/></svg></span><span class="pp" id="tr-5-2"><svg width="70" height="70" viewBox="0 0 60 60"><circle cx="30" cy="16" r="11" fill="#c6d3d5"/><path d="M10 58 q0 -28 20 -28 q20 0 20 28 z" fill="#c6d3d5"/></svg></span><span class="pp" id="tr-5-3"><svg width="70" height="70" viewBox="0 0 60 60"><circle cx="30" cy="16" r="11" fill="#c6d3d5"/><path d="M10 58 q0 -28 20 -28 q20 0 20 28 z" fill="#c6d3d5"/></svg></span><span class="pp" id="tr-5-4"><svg width="70" height="70" viewBox="0 0 60 60"><circle cx="30" cy="16" r="11" fill="#c6d3d5"/><path d="M10 58 q0 -28 20 -28 q20 0 20 28 z" fill="#c6d3d5"/></svg></span></div><div class="l">survivors live with lasting damage</div></div>
+    <div id="tr-chips"><div class="chip" id="tr-c0">HEARING LOSS</div><div class="chip" id="tr-c1">SEIZURES</div><div class="chip" id="tr-c2">BRAIN DAMAGE</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#treat-kick", {opacity:0, y:-20}, {opacity:1, y:0, duration:.45, ease:"power3.out"}, 0.05);
+    tl.fromTo("#tr-ab", {opacity:0, scale:.9}, {opacity:1, scale:1, duration:0.4, ease:"back.out(1.6)"}, 1.6520000000000001);
+    tl.fromTo("#tr-r6", {opacity:0, y:30}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 5.5089999999999995);
+    tl.fromTo("#tr-r5", {opacity:0, y:30}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 7.071);
+    tl.to("#tr-6-0 path, #tr-6-0 circle", {attr:{fill:"#d62839"}, duration:.25}, 6.538);
+    tl.to("#tr-5-0 path, #tr-5-0 circle", {attr:{fill:"#e08a1e"}, duration:.25}, 7.812);
+    tl.fromTo("#tr-c0", {opacity:0, scale:.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 8.603);
+    tl.fromTo("#tr-c1", {opacity:0, scale:.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 9.565);
+    tl.fromTo("#tr-c2", {opacity:0, scale:.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 10.551);
+    window.__timelines["treat"] = tl;
+  </script>
+</template>

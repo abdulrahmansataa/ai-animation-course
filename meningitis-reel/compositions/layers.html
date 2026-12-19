@@ -1,0 +1,17 @@
+<template>
+  <style>
+#root { position:absolute; inset:0; font-family:'Montserrat', sans-serif; color:var(--ink); overflow:hidden; }
+.kick { position:absolute; left:110px; right:110px; top:350px; text-align:center; font:800 34px/1 'Montserrat', sans-serif;
+  letter-spacing:.22em; color:var(--teal); }
+.kick b { color:var(--grey); font-weight:800; margin-right:18px; }
+.chip { display:inline-block; font:800 36px/1 'Montserrat', sans-serif; color:#fff; background:var(--ink); padding:16px 24px; border-radius:40px; }
+</style>
+  <div id="root" data-composition-id="layers" data-width="1080" data-height="1920">
+    <div class="kick" id="layers-kick"><b>02</b>THE THREE LAYERS</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#layers-kick", {opacity:0, y:-20}, {opacity:1, y:0, duration:.45, ease:"power3.out"}, 0.05);
+    window.__timelines["layers"] = tl;
+  </script>
+</template>

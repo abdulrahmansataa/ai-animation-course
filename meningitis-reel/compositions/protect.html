@@ -1,0 +1,47 @@
+<template>
+  <style>
+#root { position:absolute; inset:0; font-family:'Montserrat', sans-serif; color:var(--ink); overflow:hidden; }
+.kick { position:absolute; left:110px; right:110px; top:350px; text-align:center; font:800 34px/1 'Montserrat', sans-serif;
+  letter-spacing:.22em; color:var(--teal); }
+.kick b { color:var(--grey); font-weight:800; margin-right:18px; }
+.chip { display:inline-block; font:800 36px/1 'Montserrat', sans-serif; color:#fff; background:var(--ink); padding:16px 24px; border-radius:40px; }
+
+#pv-h { position:absolute; left:110px; right:110px; top:430px; display:flex; align-items:center; justify-content:center; gap:20px; font:900 64px/1 'Montserrat'; color:var(--teal); }
+#pv-c { position:absolute; left:110px; right:110px; top:540px; display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+#pv-c .chip { background:var(--teal); font-size:32px; }
+.pr { position:absolute; left:150px; right:110px; display:flex; align-items:center; }
+.pr span { font:900 48px/1.1 'Montserrat'; color:var(--ink); margin-left:30px; }
+</style>
+  <div id="root" data-composition-id="protect" data-width="1080" data-height="1920">
+    <div class="kick" id="protect-kick"><b>11</b>PROTECT YOURSELF</div>
+    <div id="pv-h"><svg width="70" height="70" viewBox="0 0 70 70"><path d="M35 4 l26 10 v18 c0 18 -12 30 -26 34 c-14 -4 -26 -16 -26 -34 v-18 z" fill="#007e8a"/><path d="M24 36 l8 8 l15 -17" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>VACCINES</div>
+    <div id="pv-c"><div class="chip" id="pv-hib">Hib</div><div class="chip" id="pv-pneumococcus">PNEUMOCOCCUS</div><div class="chip" id="pv-meningococcus">MENINGOCOCCUS</div></div>
+    <div class="pr" id="pr-0" style="top:700px">
+      <svg width="90" height="90" viewBox="0 0 110 110"><rect x="5" y="5" width="100" height="100" rx="28" fill="#007e8a"/>
+      <path id="pr-t0" d="M30 57 l18 18 l34 -38" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="90" stroke-dashoffset="90"/></svg>
+      <span>DON'T SHARE DRINKS</span></div>
+    <div class="pr" id="pr-1" style="top:830px">
+      <svg width="90" height="90" viewBox="0 0 110 110"><rect x="5" y="5" width="100" height="100" rx="28" fill="#007e8a"/>
+      <path id="pr-t1" d="M30 57 l18 18 l34 -38" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="90" stroke-dashoffset="90"/></svg>
+      <span>COVER YOUR COUGHS</span></div>
+    <div class="pr" id="pr-2" style="top:960px">
+      <svg width="90" height="90" viewBox="0 0 110 110"><rect x="5" y="5" width="100" height="100" rx="28" fill="#007e8a"/>
+      <path id="pr-t2" d="M30 57 l18 18 l34 -38" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="90" stroke-dashoffset="90"/></svg>
+      <span>WASH YOUR HANDS</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#protect-kick", {opacity:0, y:-20}, {opacity:1, y:0, duration:.45, ease:"power3.out"}, 0.05);
+    tl.fromTo("#pv-h", {opacity:0, y:30}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 0.24999999999999997);
+    tl.fromTo("#pv-hib", {opacity:0, scale:.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 2.656);
+    tl.fromTo("#pv-pneumococcus", {opacity:0, scale:.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 3.4370000000000003);
+    tl.fromTo("#pv-meningococcus", {opacity:0, scale:.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 4.2540000000000004);
+    tl.fromTo("#pr-0", {opacity:0, y:30}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 5.575);
+    tl.to("#pr-t0", {strokeDashoffset:0, duration:.35, ease:"power2.out"}, 5.925);
+    tl.fromTo("#pr-1", {opacity:0, y:30}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 6.416);
+    tl.to("#pr-t1", {strokeDashoffset:0, duration:.35, ease:"power2.out"}, 6.766);
+    tl.fromTo("#pr-2", {opacity:0, y:30}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 7.582000000000001);
+    tl.to("#pr-t2", {strokeDashoffset:0, duration:.35, ease:"power2.out"}, 7.932);
+    window.__timelines["protect"] = tl;
+  </script>
+</template>

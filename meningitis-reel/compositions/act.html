@@ -1,0 +1,31 @@
+<template>
+  <style>
+#root { position:absolute; inset:0; font-family:'Montserrat', sans-serif; color:var(--ink); overflow:hidden; }
+.kick { position:absolute; left:110px; right:110px; top:350px; text-align:center; font:800 34px/1 'Montserrat', sans-serif;
+  letter-spacing:.22em; color:var(--teal); }
+.kick b { color:var(--grey); font-weight:800; margin-right:18px; }
+.chip { display:inline-block; font:800 36px/1 'Montserrat', sans-serif; color:#fff; background:var(--ink); padding:16px 24px; border-radius:40px; }
+
+#ac-bg { position:absolute; inset:0; background:#d62839; }
+.ln { position:absolute; left:130px; right:130px; text-align:center; font-weight:900; color:#fff; font-family:'Montserrat'; }
+.ln u { text-decoration:none; background:#fff; color:#d62839; padding:0 12px; }
+</style>
+  <div id="root" data-composition-id="act" data-width="1080" data-height="1920">
+
+    <div id="ac-bg"></div>
+    <div class="ln" id="ac-1" style="top:420px;font-size:70px">SEE THE SIGNS?</div>
+    <div class="ln" id="ac-2" style="top:540px;font-size:136px;line-height:1">DON'T<br>WAIT.</div>
+    <div class="ln" id="ac-3" style="top:900px;font-size:52px;line-height:1.35">GO TO THE<br><u>EMERGENCY ROOM</u><br>NOW</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#ac-bg", {opacity:0}, {opacity:1, duration:.25}, 0);
+    tl.to("#ac-bg", {opacity:.86, duration:.35, yoyo:true, repeat:7, ease:"sine.inOut"}, .3);
+    tl.fromTo("#ac-1", {opacity:0, y:20}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 0.24999999999999997);
+    tl.fromTo("#ac-2", {opacity:0, scale:1.5}, {opacity:1, scale:1, duration:0.3, ease:"power4.out"}, 1.514);
+    tl.fromTo("#ac-3", {opacity:0, y:30}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 2.536);
+
+    window.__timelines["act"] = tl;
+  </script>
+</template>

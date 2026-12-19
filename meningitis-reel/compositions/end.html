@@ -1,0 +1,28 @@
+<template>
+  <style>
+#root { position:absolute; inset:0; font-family:'Montserrat', sans-serif; color:var(--ink); overflow:hidden; }
+.kick { position:absolute; left:110px; right:110px; top:350px; text-align:center; font:800 34px/1 'Montserrat', sans-serif;
+  letter-spacing:.22em; color:var(--teal); }
+.kick b { color:var(--grey); font-weight:800; margin-right:18px; }
+.chip { display:inline-block; font:800 36px/1 'Montserrat', sans-serif; color:#fff; background:var(--ink); padding:16px 24px; border-radius:40px; }
+
+#en-logo { position:absolute; left:290px; top:380px; width:500px; height:500px; object-fit:contain; }
+#en-name { position:absolute; left:110px; right:110px; top:930px; text-align:center; font:900 44px/1.2 'Montserrat'; color:var(--slate); }
+#en-tag { position:absolute; left:110px; right:110px; top:1020px; text-align:center; font:700 38px/1.2 'Montserrat'; color:var(--grey); }
+</style>
+  <div id="root" data-composition-id="end" data-width="1080" data-height="1920">
+
+    <img id="en-logo" src="assets/img/logo.jpg" alt="">
+    <div id="en-name">Gifted Students School · Basra</div>
+    <div id="en-tag">Share this. It could save a life.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#en-logo", {opacity:0, scale:.85}, {opacity:1, scale:1, duration:.6, ease:"back.out(1.5)"}, .1);
+    tl.fromTo("#en-name", {opacity:0, y:20}, {opacity:1, y:0, duration:.4, ease:"power3.out"}, .5);
+    tl.fromTo("#en-tag", {opacity:0}, {opacity:1, duration:.4}, .9);
+
+    window.__timelines["end"] = tl;
+  </script>
+</template>

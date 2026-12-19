@@ -1,0 +1,39 @@
+<template>
+  <style>
+#root { position:absolute; inset:0; font-family:'Montserrat', sans-serif; color:var(--ink); overflow:hidden; }
+.kick { position:absolute; left:110px; right:110px; top:350px; text-align:center; font:800 34px/1 'Montserrat', sans-serif;
+  letter-spacing:.22em; color:var(--teal); }
+.kick b { color:var(--grey); font-weight:800; margin-right:18px; }
+.chip { display:inline-block; font:800 36px/1 'Montserrat', sans-serif; color:#fff; background:var(--ink); padding:16px 24px; border-radius:40px; }
+
+#hk-q { position:absolute; left:110px; right:110px; top:360px; text-align:center; }
+#hk-q .small { font:700 52px/1 'Montserrat'; color:var(--grey); letter-spacing:.06em; }
+#hk-q .big { font:900 118px/1.05 'Montserrat'; color:var(--teal); letter-spacing:-.02em; margin-top:18px; }
+.sym { position:absolute; left:110px; right:110px; text-align:center; font:900 92px/1 'Montserrat'; color:var(--ink); }
+#hk-s1 { top:660px; } #hk-s2 { top:790px; font-size:64px; } #hk-s3 { top:900px; }
+#hk-clock { position:absolute; left:110px; right:110px; top:1030px; text-align:center; font:800 40px/1 'Montserrat'; color:#d62839; letter-spacing:.14em; }
+#hk-pulse { position:absolute; left:340px; top:590px; width:400px; height:400px; border-radius:50%;
+  background:radial-gradient(circle, rgba(214,40,57,.20), rgba(214,40,57,0) 70%); }
+</style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+
+    <div id="hk-q"><div class="small">could it be</div><div class="big">MENINGITIS?</div></div>
+    <div class="sym" id="hk-s1">FEVER</div>
+    <div class="sym" id="hk-s2">TERRIBLE HEADACHE</div>
+    <div class="sym" id="hk-s3">STIFF NECK</div>
+    <div id="hk-clock">EVERY HOUR COUNTS</div>
+    <div id="hk-pulse"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#hk-q .big", {scale:1}, {scale:1.04, duration:.5, yoyo:true, repeat:5, ease:"sine.inOut"}, 0);
+    [["#hk-s1",0.35],["#hk-s2",1.37],["#hk-s3",2.692]].forEach(([s,t])=>
+      tl.fromTo(s, {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:.28, ease:"power4.out"}, t));
+    tl.fromTo("#hk-pulse", {opacity:0, scale:.6}, {opacity:1, scale:1.5, duration:1.2, ease:"power2.out"}, 3.834);
+    tl.to("#hk-q .big", {color:"#d62839", duration:.3}, 4.086);
+    tl.fromTo("#hk-clock", {opacity:0, scale:1.3}, {opacity:1, scale:1, duration:0.4, ease:"power3.out"}, 5.18);
+
+    window.__timelines["hook"] = tl;
+  </script>
+</template>
