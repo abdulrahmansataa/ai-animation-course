@@ -11,7 +11,7 @@ TO TEACH
 
 SET UP THE LAPTOP (once)
   1. Copy ..\skills\animation-course-setup (repo root) into  C:\Users\<you>\.claude\skills\
-     Get blocky-3d-story-video from Bots & All: https://www.youtube.com/watch?v=RdjbXyLUr1k
+     Get blocky-3d-story-video (Bots & All) from Google Drive: https://drive.google.com/file/d/1bcdeCoJg6jEf2WQVgZQWqNUSmL-8uYmR/view
   2. In PowerShell:
      powershell -ExecutionPolicy Bypass -File "$HOME\.claude\skills\animation-course-setup\install.ps1" -CheckOnly
      then the same command without -CheckOnly to install what is missing.

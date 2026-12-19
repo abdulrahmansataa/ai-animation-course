@@ -79,7 +79,7 @@ powershell -ExecutionPolicy Bypass -File "$HOME\.claude\skills\animation-course-
 | blender-mcp | يسمح للوكيل بالتحكم في Blender | https://github.com/ahujasid/blender-mcp |
 | Roblox Studio | صنع ألعاب Roblox | https://create.roblox.com/docs/studio/setup |
 | Roblox Studio MCP | ربط الوكيل بـ Studio: Assistant ثم ⋯ ثم Manage MCP Servers | https://create.roblox.com/docs/studio/mcp |
-| blocky-3d-story-video | مهارة فيلم القصة: الشرح ورابط التحميل في وصف الفيديو | https://www.youtube.com/watch?v=RdjbXyLUr1k |
+| blocky-3d-story-video | مهارة فيلم القصة: تحميل المهارة (Roblox Animation.zip) | https://drive.google.com/file/d/1bcdeCoJg6jEf2WQVgZQWqNUSmL-8uYmR/view |
 | edge-tts | صوت راوٍ مجاني بالإنكليزية والعربية | https://github.com/rany2/edge-tts |
 
 ## قواعد العمل مع الوكيل
@@ -417,7 +417,7 @@ cube.keyframe_insert("location", frame=48)
 - حدود الطريقة: الأفاتار الحقيقي لا يُصدَّر، الوجوه بسيطة، وحقوق الملابس المشهورة.
 
 ### التجهيز
-- المهارة مجانية: رابطها في وصف فيديو Bots & All على YouTube (في جدول الروابط). فكّها داخل `.claude/skills/`.
+- المهارة مجانية: حمّلها من Google Drive: [Roblox Animation.zip](https://drive.google.com/file/d/1bcdeCoJg6jEf2WQVgZQWqNUSmL-8uYmR/view). فكّها داخل `.claude/skills/`.
 - Node.js وPython وFFmpeg مثبّتة (مهارة التجهيز تثبّتها). الوكيل ينشئ مجلد الاستوديو ويثبّت مكتباته (npm وvenv) في أول مرة.
 - اسم مستخدم Roblox إذا أردت أن يكون أفاتارك هو الراوي.
 - الإخراج الكامل ١٠–٢٠ دقيقة حسب الجهاز، ومساحة نحو ٢ GB.

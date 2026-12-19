@@ -48,7 +48,7 @@ powershell -ExecutionPolicy Bypass -File "$HOME\.claude\skills\animation-course-
 
 **5. Roblox** (`demo/roblox`). Through Roblox Studio's MCP server, the agent built a small place (`WaveExample.rbxlx`) with an NPC that waves three times when a player presses its prompt (`WaveNPC.server.luau`). The animation is written as keyframes in code, so nothing has to be uploaded.
 
-**6. A Roblox-style story film** (`demo/roblox-story`). "Shadows Leave At Sunset" was made with the free **blocky-3d-story-video** skill by Bots & All ([video](https://www.youtube.com/watch?v=RdjbXyLUr1k)). It isn't copied here because it's their work; get it from their video. The pipeline has these stages:
+**6. A Roblox-style story film** (`demo/roblox-story`). "Shadows Leave At Sunset" was made with the free **blocky-3d-story-video** skill by Bots & All ([download the skill](https://drive.google.com/file/d/1bcdeCoJg6jEf2WQVgZQWqNUSmL-8uYmR/view)). It isn't copied here because it's their work; get it from their video. The pipeline has these stages:
 - titles
 - script (`script.txt`)
 - voice (edge-tts)
@@ -95,7 +95,7 @@ The medical facts follow WHO and CDC guidance. Have a doctor or a biology teache
 | Skill | Author | Where |
 | --- | --- | --- |
 | animation-course-setup | Abdulrahman Sataa | `skills/` in this repo |
-| blocky-3d-story-video | Bots & All | [YouTube](https://www.youtube.com/watch?v=RdjbXyLUr1k) |
+| blocky-3d-story-video | Bots & All | [Google Drive](https://drive.google.com/file/d/1bcdeCoJg6jEf2WQVgZQWqNUSmL-8uYmR/view) |
 | HyperFrames skills (hyperframes, hyperframes-cli, media-use) | HeyGen | [github.com/heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | Blender MCP | ahujasid | [github.com/ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) |
 
