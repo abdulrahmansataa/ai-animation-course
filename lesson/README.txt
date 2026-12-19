@@ -4,11 +4,10 @@ AI AGENTS FOR VIDEO & ANIMATION - teaching folder
 Copy this whole folder to the laptop. Keep the folder structure.
 
 TO TEACH
-  present.html      Blog-style lesson to show on the projector (no quiz). Open in Chrome or Edge.
-                    Scroll down as you teach. A+ / A- change the text size, F11 = full screen,
-                    the theme button switches light / dark. Videos play from the media folder.
-  index.html        The full lesson page (plan, timer, links, quiz).
-  lesson.pdf        Printable version of the lesson page (with quiz answers).
+  LESSON.md         The whole lesson in Arabic: skills, tools and links, rules, and each part
+                    with its idea, prompts, commands, checks and exercises. GitHub shows it as a page.
+                    Videos and music for each part are in the media folder.
+  lesson.pdf        Printable version of the lesson.
 
 SET UP THE LAPTOP (once)
   1. Copy ..\skills\animation-course-setup (repo root) into  C:\Users\<you>\.claude\skills\
@@ -26,6 +25,3 @@ DEMO FILES
 
 The story-video studio itself (I:\blocky-studio, 1.7 GB) is not copied:
 the blocky-3d-story-video skill builds a new one on the laptop the first time.
-
-Rebuilding: after editing index.html, run  python build_present.py
-to update present.html, which reads the lesson data from index.html.

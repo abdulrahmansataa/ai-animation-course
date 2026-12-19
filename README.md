@@ -2,7 +2,7 @@
 
 By **Abdulrahman Sataa**
 
-A 105-minute bilingual lesson (Arabic explanations, English prompts). Students learn to direct an AI coding agent to make real media, using free tools only: video editing, 2D animation, music, 3D in Blender, and a Roblox story film. The repo also holds a health-awareness Reel made the same way for the Gifted Students School, Basra.
+A bilingual lesson (Arabic explanations, English prompts). Students learn to direct an AI coding agent to make real media, using free tools only: video editing, 2D animation, music, 3D in Blender, and a Roblox story film. The repo also holds a health-awareness Reel made the same way for the Gifted Students School, Basra.
 
 Everything here was made by giving an agent plain-language instructions, checking what it produced and asking for changes. The agent wrote the scripts; I reviewed every result before keeping it.
 
@@ -10,8 +10,7 @@ Everything here was made by giving an agent plain-language instructions, checkin
 
 | Folder | What it is |
 | --- | --- |
-| `lesson/present.html` | The lesson as a scrolling blog page, for the projector. No quiz. |
-| `lesson/index.html` | The full lesson page: plan, timer, prompts, links and quiz. |
+| `lesson/LESSON.md` | The full lesson in Arabic: skills, tools and links, rules, and each part with its idea, prompts, commands, checks and exercises. |
 | `lesson/lesson.pdf` | Printable version of the lesson page, with the quiz answer key. |
 | `lesson/media/` | The example videos and the song played in class. |
 | `lesson/demo/` | The source files behind each example (see below). |
